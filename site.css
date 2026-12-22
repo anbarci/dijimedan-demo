@@ -62,7 +62,16 @@ fieldset>p{display:none}
 @media(hover:hover){.sec:hover{border-color:var(--sari)}}
 .gonder{grid-column:1/-1;text-align:center;padding-top:34px}
 .gonder .dugme{font-size:22px;min-height:66px;padding-inline:40px}
+.bilgi{margin:16px auto 0;font-size:16px;color:var(--soluk)}
+.bilgi a{display:inline-block;padding:10px 4px;color:#fff;font-weight:700}
 #uyari{min-height:1.5em;margin-bottom:8px;font-weight:700;color:var(--sari)}
+
+.metin{max-width:760px;margin:auto;padding:48px 20px 72px;overflow-wrap:break-word}
+.metin h1{font-size:clamp(32px,5vw,48px)}
+.metin h2{font-size:24px;margin:38px 0 10px}
+.metin p,.metin li{line-height:1.6}
+.metin p+p{margin-top:12px}
+.metin ul{padding-left:22px;display:grid;gap:8px}.metin ul+p{margin-top:14px}
 
 .slogan{padding:88px var(--kenar) 72px;font-weight:900;font-size:clamp(34px,6vw,76px);line-height:1.1;letter-spacing:-.025em;text-align:center}
 footer{padding:0 20px 44px;text-align:center;color:var(--soluk);font-size:16px}
