@@ -16,7 +16,10 @@ addEventListener('pointerdown', () => { dokunma = true; }); addEventListener('ke
 
 // WhatsApp düğmesi yalnız iki soru da yanıtlanınca görünür; geri dönüşte tarayıcının sakladığı seçimler için pageshow
 const tamam = () => form.ihtiyac.value && form.calisma.value;
-const goster = () => { gonder.hidden = !tamam(); };
+const goster = () => {
+  gonder.hidden = !tamam();
+  form.querySelectorAll('.sec').forEach(s => s.classList.toggle('secili', s.querySelector('input').checked));
+};
 addEventListener('pageshow', goster);
 
 form.addEventListener('change', () => {

@@ -61,16 +61,16 @@ fieldset>p{display:none}
 #calisma b{font-size:23px}
 .sec small{font-size:17px;color:var(--soluk)}
 .sec i{flex:none;width:26px;height:26px;border:2px solid #fff;border-radius:50%;transition:box-shadow .16s,border-color .16s}
-.sec:has(:checked),.sec.secili{border-color:var(--sari);background:#421A52}
+.sec.secili{border-color:var(--sari);background:#421A52}
 .sec input:checked~i{border-color:var(--sari);background:var(--sari);box-shadow:inset 0 0 0 4px #421A52}
 .sec:has(:focus-visible){outline:3px solid #fff;outline-offset:3px}
 @media(hover:hover){.sec:hover{border-color:var(--sari)}}
 .gonder{grid-column:1/-1;text-align:center;padding-top:34px}
 .gonder .dugme{font-size:22px;min-height:66px;padding-inline:40px}
 .bilgi{margin:16px auto 0;font-size:16px;color:var(--soluk)}
-.bilgi a{display:inline-block;padding:10px 4px;color:#fff;font-weight:700}
+.bilgi a{display:table;margin:auto;padding:10px 4px;color:#fff;font-weight:700}
 
-.hakkimizda{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;max-width:1040px;margin:auto;padding:96px 20px 0}
+.hakkimizda{scroll-margin-top:-56px;display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;max-width:1040px;margin:auto;padding:96px 20px 0}
 .hakkimizda img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 18px 40px rgb(10 2 14/.45)}
 .hakkimizda p{margin-top:16px;line-height:1.55}
 .hakkimizda figure{margin-top:20px}
@@ -78,7 +78,7 @@ fieldset>p{display:none}
 .hakkimizda blockquote{font-weight:700;font-size:20px;line-height:1.3;color:var(--sari)}
 .hakkimizda figcaption{color:var(--soluk);font-size:16px}
 
-.sss{max-width:800px;margin:auto;padding:88px 20px 0}
+.sss{scroll-margin-top:-48px;max-width:800px;margin:auto;padding:88px 20px 0}
 .sss h2{text-align:center;margin-bottom:26px}
 .sss details{border-bottom:1px solid var(--cizgi)}
 .sss summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;padding:14px 0;font-weight:700;font-size:20px;line-height:1.3;cursor:pointer;list-style:none}
@@ -129,8 +129,8 @@ footer a{display:inline-flex;align-items:center;vertical-align:middle;gap:8px;pa
   .gonder{padding-top:20px}
   .gonder .dugme{width:100%;font-size:20px;padding-inline:14px}
   .puan{justify-content:flex-start;gap:10px;padding:6px 18px 4px;font-size:17px;white-space:nowrap}.puan strong{font-size:36px}.yildiz{gap:1px;font-size:15px}
-  .hakkimizda{display:block;padding:68px 18px 0}.hakkimizda img{margin-bottom:28px}
-  .sss{padding:64px 18px 0}.sss h2{text-align:left;margin-bottom:12px}.sss summary{font-size:18px}.sss details p{padding-right:20px}
+  .hakkimizda{scroll-margin-top:-40px;display:block;padding:68px 18px 0}.hakkimizda img{margin-bottom:28px}
+  .sss{scroll-margin-top:-36px;padding:64px 18px 0}.sss h2{text-align:left;margin-bottom:12px}.sss summary{font-size:18px}.sss details p{padding-right:20px}
   .slogan{font-size:clamp(34px,9.6vw,42px);text-align:left;padding-block:60px 44px}
   footer{text-align:left;padding-inline:18px}footer a{padding-left:0}
 }
