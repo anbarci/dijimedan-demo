@@ -85,8 +85,7 @@ fieldset>p{display:none}
 
 .slogan{padding:88px var(--kenar) 72px;font-weight:900;font-size:clamp(34px,6vw,76px);line-height:1.1;letter-spacing:-.025em;text-align:center}
 footer{padding:0 20px 44px;text-align:center;color:var(--soluk);font-size:16px}
-address{font-style:normal}
-footer a{display:inline-block;padding:10px;color:#fff;font-weight:700}
+footer a{display:inline-flex;align-items:center;vertical-align:middle;gap:8px;padding:10px;color:#fff;font-weight:700}
 
 @media(max-width:1000px){
   .giris{--g:min(74vw,56svh);display:block;min-height:0;padding-block:calc(var(--g) - 34px) 40px}
