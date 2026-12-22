@@ -14,16 +14,18 @@ const dar = matchMedia('(max-width:760px)');
 let dokunma = false;
 addEventListener('pointerdown', () => { dokunma = true; }); addEventListener('keydown', () => { dokunma = false; });
 
-// WhatsApp düğmesi yalnız iki soru da yanıtlanınca görünür; geri dönüşte tarayıcının sakladığı seçimler için pageshow
+const uyari = document.createElement('p');
+uyari.className = 'uyari'; uyari.setAttribute('role', 'alert');
+
+// geri dönüşte tarayıcının sakladığı seçimler için pageshow
 const tamam = () => form.ihtiyac.value && form.calisma.value;
 const goster = () => {
-  gonder.hidden = !tamam();
   form.querySelectorAll('.sec').forEach(s => s.classList.toggle('secili', s.querySelector('input').checked));
 };
 addEventListener('pageshow', goster);
 
 form.addEventListener('change', () => {
-  goster();
+  goster(); uyari.remove();
   if (!dokunma) return; // ok tuşuyla gezerken sayfa kaymasın
   if (tamam()) setTimeout(() => gonder.scrollIntoView({ block: dar.matches ? 'end' : 'nearest' }), 260);
   else if (dar.matches && !form.calisma.value) setTimeout(() => $('#calisma').scrollIntoView(), 260);
@@ -32,5 +34,10 @@ form.addEventListener('change', () => {
 
 form.addEventListener('submit', e => {
   e.preventDefault();
-  if (tamam()) location.href = 'https://wa.me/905459325821?text=' + encodeURIComponent(mesaj(form.ihtiyac.value, form.calisma.value));
+  if (!tamam()) { // eksik soruya götür
+    const soru = $(form.ihtiyac.value ? '#calisma' : '#ihtiyac');
+    soru.querySelector('.sec').before(uyari); uyari.textContent = 'Devam etmek için birini seçin.';
+    return soru.scrollIntoView();
+  }
+  location.href = 'https://wa.me/905459325821?text=' + encodeURIComponent(mesaj(form.ihtiyac.value, form.calisma.value));
 });

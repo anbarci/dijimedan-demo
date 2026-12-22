@@ -63,6 +63,7 @@ fieldset>p{display:none}
 @media(hover:hover){.sec:hover{border-color:var(--sari)}}
 .gonder{grid-column:1/-1;text-align:center;padding-top:34px}
 .gonder .dugme{font-size:22px;min-height:66px;padding-inline:40px}
+.uyari{margin:0 0 12px;color:var(--sari);font-weight:700}
 .bilgi{margin:16px auto 0;font-size:16px;color:var(--soluk)}
 .bilgi a{display:table;margin:auto;padding:10px 4px;color:#fff;font-weight:700}
 
